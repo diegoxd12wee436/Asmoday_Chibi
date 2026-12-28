@@ -1,64 +1,202 @@
 {
   "format": "Asmoday Chibi animation atlas",
   "version": 1,
-  "status": "art_pending",
+  "target": "OpenAI ChatGPT desktop pet / Codex pet v1",
+  "status": "source_review_pending",
   "atlas": {
-    "file": "Asmoday_Chibi_Atlas.png",
+    "file": "spritesheet.png",
     "width": 1536,
-    "height": 2288,
+    "height": 1872,
     "frame_width": 192,
     "frame_height": 208,
     "columns": 8,
-    "rows": 11,
-    "capacity": 88,
-    "packing": "row-major"
+    "rows": 9,
+    "capacity": 72,
+    "packing": "fixed_activity_rows"
   },
   "frame_alignment": {
     "horizontal": "center",
     "vertical": "bottom",
     "notes": [
       "Keep a consistent bottom-center anchor for grounded poses.",
-      "Keep head and hair inside the frame with safe transparent padding.",
-      "Do not independently resize individual frames to fill the cell."
+      "Keep head and hair inside each frame with transparent padding.",
+      "Do not independently resize individual frames to fill the cell.",
+      "Leave every unused cell fully transparent."
     ]
   },
   "sequences": [
-    { "name": "idle", "frame_indices": [0, 1, 2, 3, 4, 5], "status": "not_generated" },
-    { "name": "run_right", "frame_indices": [6, 7, 8, 9, 10, 11, 12, 13], "status": "not_generated" },
-    { "name": "run_left", "frame_indices": [14, 15, 16, 17, 18, 19, 20, 21], "status": "not_generated" },
-    { "name": "wave", "frame_indices": [22, 23, 24, 25], "status": "not_generated" },
-    { "name": "jump", "frame_indices": [26, 27, 28, 29, 30], "status": "not_generated" },
-    { "name": "failed", "frame_indices": [31, 32, 33, 34, 35, 36, 37, 38], "status": "not_generated" },
-    { "name": "waiting", "frame_indices": [39, 40, 41, 42, 43, 44], "status": "not_generated" },
-    { "name": "working", "frame_indices": [45, 46, 47, 48, 49, 50], "status": "not_generated" },
-    { "name": "reviewing", "frame_indices": [51, 52, 53, 54, 55, 56], "status": "not_generated" }
-  ],
-  "anchors": [
-    { "name": "UP", "frame_index": 57, "status": "not_generated" },
-    { "name": "RIGHT", "frame_index": 58, "status": "not_generated" },
-    { "name": "DOWN", "frame_index": 59, "status": "not_generated" },
-    { "name": "LEFT", "frame_index": 60, "status": "not_generated" }
-  ],
-  "turns": [
     {
-      "name": "turn_clockwise",
-      "frame_indices": [61, 62, 63, 64, 65, 66, 67, 68],
-      "directions": ["UP", "UP_RIGHT", "RIGHT", "DOWN_RIGHT", "DOWN", "DOWN_LEFT", "LEFT", "UP_LEFT"],
-      "status": "not_generated"
+      "name": "idle",
+      "native_state": "idle",
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "loop": true,
+      "status": "source_sheet_review_required"
     },
     {
-      "name": "turn_counterclockwise",
-      "frame_indices": [69, 70, 71, 72, 73, 74, 75, 76],
-      "directions": ["UP", "UP_LEFT", "LEFT", "DOWN_LEFT", "DOWN", "DOWN_RIGHT", "RIGHT", "UP_RIGHT"],
-      "status": "not_generated"
+      "name": "run_right",
+      "native_state": "running-right",
+      "frame_indices": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "loop": true,
+      "status": "source_sheet_review_required"
+    },
+    {
+      "name": "run_left",
+      "native_state": "running-left",
+      "frame_indices": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "loop": true,
+      "status": "source_sheet_review_required"
+    },
+    {
+      "name": "wave",
+      "native_state": "waving",
+      "frame_indices": [
+        24,
+        25,
+        26,
+        27
+      ],
+      "loop": false,
+      "status": "source_sheet_review_required"
+    },
+    {
+      "name": "jump",
+      "native_state": "jumping",
+      "frame_indices": [
+        32,
+        33,
+        34,
+        35,
+        36
+      ],
+      "loop": false,
+      "status": "source_sheet_review_required"
+    },
+    {
+      "name": "failed",
+      "native_state": "failed",
+      "frame_indices": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ],
+      "loop": false,
+      "status": "source_sheet_review_required"
+    },
+    {
+      "name": "waiting",
+      "native_state": "waiting",
+      "frame_indices": [
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "loop": true,
+      "status": "source_sheet_review_required"
+    },
+    {
+      "name": "working",
+      "native_state": "running",
+      "frame_indices": [
+        56,
+        57,
+        58,
+        59,
+        60,
+        61
+      ],
+      "loop": true,
+      "status": "source_sheet_review_required"
+    },
+    {
+      "name": "reviewing",
+      "native_state": "review",
+      "frame_indices": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69
+      ],
+      "loop": true,
+      "status": "source_sheet_review_required"
     }
   ],
-  "reserved_empty_cells": [77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87],
+  "reserved_empty_cells": [
+    6,
+    7,
+    28,
+    29,
+    30,
+    31,
+    37,
+    38,
+    39,
+    54,
+    55,
+    62,
+    63,
+    70,
+    71
+  ],
+  "reference_material": {
+    "direction_anchors": [
+      "UP",
+      "RIGHT",
+      "DOWN",
+      "LEFT"
+    ],
+    "turn_strips": [
+      {
+        "name": "turn_clockwise",
+        "expected_frames": 8
+      },
+      {
+        "name": "turn_counterclockwise",
+        "expected_frames": 8
+      }
+    ],
+    "note": "Keep these as source/reference assets. They are not part of the documented native v1 nine-row atlas and must not be inserted into activity rows."
+  },
   "production_notes": [
-    "The current contact sheets are visual explorations, not validated animation frames.",
-    "Use the primary base PNG as the visual identity reference.",
-    "Keep hair roots stable and preserve the six planned fringe response zones.",
-    "Avoid frame-to-frame changes to face shape, eye placement, costume details, and body scale.",
-    "The atlas is a target layout; do not mark sequences complete until each frame has been reviewed."
+    "Use 01_Asmoday_Chibi_Base.png as the primary identity reference.",
+    "04_Generated_Sprite_Contact_Sheet.png and 05_Generated_Sprite_Contact_Sheet_Alt.png contain grouped source artwork; they are not yet a verified fixed-cell atlas.",
+    "Review the contact sheets and extract existing poses before generating any replacement art.",
+    "Keep face shape, eye placement, costume details, body scale, and bottom-center anchor consistent.",
+    "The four directional anchors and two turn strips remain preserved as separate reference material.",
+    "Do not mark a sequence complete until its individual frames have been extracted and visually checked."
   ]
 }
