@@ -1,0 +1,64 @@
+{
+  "format": "Asmoday Chibi animation atlas",
+  "version": 1,
+  "status": "art_pending",
+  "atlas": {
+    "file": "Asmoday_Chibi_Atlas.png",
+    "width": 1536,
+    "height": 2288,
+    "frame_width": 192,
+    "frame_height": 208,
+    "columns": 8,
+    "rows": 11,
+    "capacity": 88,
+    "packing": "row-major"
+  },
+  "frame_alignment": {
+    "horizontal": "center",
+    "vertical": "bottom",
+    "notes": [
+      "Keep a consistent bottom-center anchor for grounded poses.",
+      "Keep head and hair inside the frame with safe transparent padding.",
+      "Do not independently resize individual frames to fill the cell."
+    ]
+  },
+  "sequences": [
+    { "name": "idle", "frame_indices": [0, 1, 2, 3, 4, 5], "status": "not_generated" },
+    { "name": "run_right", "frame_indices": [6, 7, 8, 9, 10, 11, 12, 13], "status": "not_generated" },
+    { "name": "run_left", "frame_indices": [14, 15, 16, 17, 18, 19, 20, 21], "status": "not_generated" },
+    { "name": "wave", "frame_indices": [22, 23, 24, 25], "status": "not_generated" },
+    { "name": "jump", "frame_indices": [26, 27, 28, 29, 30], "status": "not_generated" },
+    { "name": "failed", "frame_indices": [31, 32, 33, 34, 35, 36, 37, 38], "status": "not_generated" },
+    { "name": "waiting", "frame_indices": [39, 40, 41, 42, 43, 44], "status": "not_generated" },
+    { "name": "working", "frame_indices": [45, 46, 47, 48, 49, 50], "status": "not_generated" },
+    { "name": "reviewing", "frame_indices": [51, 52, 53, 54, 55, 56], "status": "not_generated" }
+  ],
+  "anchors": [
+    { "name": "UP", "frame_index": 57, "status": "not_generated" },
+    { "name": "RIGHT", "frame_index": 58, "status": "not_generated" },
+    { "name": "DOWN", "frame_index": 59, "status": "not_generated" },
+    { "name": "LEFT", "frame_index": 60, "status": "not_generated" }
+  ],
+  "turns": [
+    {
+      "name": "turn_clockwise",
+      "frame_indices": [61, 62, 63, 64, 65, 66, 67, 68],
+      "directions": ["UP", "UP_RIGHT", "RIGHT", "DOWN_RIGHT", "DOWN", "DOWN_LEFT", "LEFT", "UP_LEFT"],
+      "status": "not_generated"
+    },
+    {
+      "name": "turn_counterclockwise",
+      "frame_indices": [69, 70, 71, 72, 73, 74, 75, 76],
+      "directions": ["UP", "UP_LEFT", "LEFT", "DOWN_LEFT", "DOWN", "DOWN_RIGHT", "RIGHT", "UP_RIGHT"],
+      "status": "not_generated"
+    }
+  ],
+  "reserved_empty_cells": [77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87],
+  "production_notes": [
+    "The current contact sheets are visual explorations, not validated animation frames.",
+    "Use the primary base PNG as the visual identity reference.",
+    "Keep hair roots stable and preserve the six planned fringe response zones.",
+    "Avoid frame-to-frame changes to face shape, eye placement, costume details, and body scale.",
+    "The atlas is a target layout; do not mark sequences complete until each frame has been reviewed."
+  ]
+}
