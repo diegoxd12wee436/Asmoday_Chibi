@@ -1,0 +1,22 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Asmoday Chibi • 60 Hz</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,sans-serif;background:#131018;color:#faf5f0}
+*{box-sizing:border-box} body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 45% 25%,#2c1b29,#131018 66%)}
+main{width:min(95vw,950px);margin:0 auto;padding:clamp(16px,3vw,34px);display:grid;gap:14px}
+header{display:flex;align-items:flex-end;justify-content:space-between;gap:15px} h1{font-size:clamp(20px,4vw,32px);font-weight:700;letter-spacing:-.05em;margin:0;color:#fff3e8}
+.kicker{font-size:10px;text-transform:uppercase;letter-spacing:.21em;color:#d9ab7b;margin-bottom:3px} .badge{font-size:11px;border:1px solid #6b4d49;border-radius:99px;color:#f5d9b8;padding:7px 9px;white-space:nowrap}
+.stage{position:relative;min-height:300px;border:1px solid #70524f;border-radius:20px;background:radial-gradient(ellipse at 50% 53%,#4d353a 0,#211a24 52%,#17141d 85%);overflow:hidden;display:grid;place-items:center}
+.stage::before{content:"";position:absolute;inset:18px;border:1px solid #e6c4a01b;border-radius:11px;pointer-events:none}
+canvas{width:min(100%,520px);height:auto;aspect-ratio:12/13;display:block;position:relative}
+.caption{position:absolute;bottom:15px;left:17px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#eddac2;pointer-events:none}
+.status{position:absolute;right:14px;top:12px;color:#eed4b3;font-size:11px;pointer-events:none}
+.controls{display:flex;justify-content:center;flex-wrap:wrap;gap:7px}
+button{font:inherit;font-size:13px;padding:9px 14px;border:1px solid #6a4d50;border-radius:9px;background:#2b202a;color:#f7ede2;cursor:pointer}
+button:hover,button:focus-visible{border-color:#e9b77c;outline:none}button[aria-pressed=true]{background:#6a3340;border-color:#ffc98f;color:white}
+footer{font-size:12px;color:#a99099;text-align:center;line-height:1.5} .error{color:#ffd5d1}
+@media(max-width:500px){main{padding:12px}canvas{max-height:56vh}.stage{min-height:250px;padding:10px}.badge{font-size:9px}}
+</style></head><body><main><header><div><div class="kicker">Marfil · Retrato animado</div><h1>Asmoday Chibi</h1></div><div class="badge">Motor continuo · 60 Hz</div></header>
+<section class="stage" id="stage" aria-label="Retrato animado de Asmoday Chibi"><canvas id="pet" width="384" height="416" aria-label="Asmoday"></canvas><div class="caption" id="cap">Cargando arte…</div><div class="status" id="status"></div></section>
+<nav id="controls" class="controls" aria-label="Animaciones"></nav>
+<footer id="foot">Visor independiente sin conexión. Animación interpolada de poses originales, respiración y movimiento secundario.<br>La skin nativa de Dot usa su propia cadencia fija.</footer></main>
+<script src="assets.js"></script><script src="assets-data-00.js"></script><script src="assets-data-01.js"></script><script src="assets-data-02.js"></script><script src="assets-data-03.js"></script><script src="assets-data-04.js"></script><script src="assets-data-05.js"></script><script src="assets-data-06.js"></script><script src="assets-data-07.js"></script><script src="assets-data-08.js"></script><script src="assets-data-09.js"></script><script src="assets-data-10.js"></script><script src="motion.js"></script></body></html>

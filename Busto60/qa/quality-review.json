@@ -1,0 +1,70 @@
+{
+  "ok": true,
+  "atlas": "art/Asmoday_Chibi_Busto_v2.png",
+  "encoded_bytes": 3685993,
+  "sha256": "06a4e2147742bc081406129d1d137c28a1a44dd32cfb7c12a1778dcb41636599",
+  "jump": {
+    "idle_baseline": 198,
+    "jump_baselines": [
+      199,
+      193,
+      176,
+      191,
+      199
+    ],
+    "airborne_lift_pixels": 23,
+    "landing_delta_pixels": 1
+  },
+  "look_registration": {
+    "neutral_center_x": 95.0,
+    "look_centers_x": [
+      92.5,
+      92.0,
+      90.0,
+      90.0,
+      90.5,
+      91.0,
+      91.0,
+      91.0,
+      96.0,
+      96.5,
+      96.0,
+      95.0,
+      94.5,
+      94.5,
+      95.0,
+      94.5
+    ],
+    "look_widths": [
+      127,
+      126,
+      124,
+      124,
+      123,
+      124,
+      126,
+      126,
+      124,
+      123,
+      122,
+      120,
+      119,
+      119,
+      120,
+      121
+    ],
+    "maximum_center_drift_pixels": 5.0,
+    "maximum_width_ratio": 1.0672268907563025
+  },
+  "errors": [],
+  "warnings": [
+    "look direction 022.5 accepted with a reviewed warning",
+    "look direction 067.5 accepted with a reviewed warning",
+    "look direction 157.5 accepted with a reviewed warning",
+    "look direction 202.5 accepted with a reviewed warning",
+    "look direction 292.5 accepted with a reviewed warning",
+    "look direction 337.5 accepted with a reviewed warning",
+    "157.5->180 diff is a local outlier (2689 pixels vs neighbor average 1028)",
+    "337.5->000 diff is a local outlier (2414 pixels vs neighbor average 982)"
+  ]
+}

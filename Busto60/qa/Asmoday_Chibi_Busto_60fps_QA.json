@@ -1,0 +1,97 @@
+{
+  "native_atlas_sha256": "06a4e2147742bc081406129d1d137c28a1a44dd32cfb7c12a1778dcb41636599",
+  "embedded_atlas_sha256": "06a4e2147742bc081406129d1d137c28a1a44dd32cfb7c12a1778dcb41636599",
+  "video_sha256": "3fab4825568dad2f244e22685324256c9b850e7b65455443c24d8011bb1a6219",
+  "video_codec": "h264",
+  "video_resolution": [
+    576,
+    624
+  ],
+  "fps": "60/1",
+  "video_duration_s": 22.783333,
+  "video_frames": 1367,
+  "pts_step_unique": [
+    256
+  ],
+  "pts_step_expected_60fps": 256,
+  "decoded_unique_frames": 1367,
+  "consecutive_duplicate_frames": 0,
+  "audio_streams": 0,
+  "source_render_frames": {
+    "standard": 1079,
+    "look": 288,
+    "standard_unique": 1079,
+    "look_unique": 288
+  },
+  "verified_standard_textures": 116,
+  "verified_total_textures": 150,
+  "texture_chunks": 11,
+  "max_chunk_bytes": 1960444,
+  "source_provenance": {
+    "idle": {
+      "type": "source-strip",
+      "sha256": "e758e8b63f107ec647e276fe396c5341ba185ac7ef942d43ee42fd356be8c283"
+    },
+    "running-right": {
+      "type": "source-strip",
+      "sha256": "5877c5a8ce317d8bda4a7271d8283bcff3308f78e1e5d97abf085c62448bb137"
+    },
+    "running-left": {
+      "type": "source-strip",
+      "sha256": "bbf20f8699c99bc614e5db389f152f00eaae6f7ce5faf84d0f9ca5f39f9e43ab"
+    },
+    "waving": {
+      "type": "source-strip",
+      "sha256": "af78ac5a3afb09b6a12dab98e63746560c97fdd8aa144f333bd6f5b749fcf0de"
+    },
+    "jumping": {
+      "type": "source-strip",
+      "sha256": "7576ea0e2a331eb763ebbad087e1349b03768ad47234fb47ce5b5b33f9c23661"
+    },
+    "failed": {
+      "type": "source-strip",
+      "sha256": "e26f51e85c2455ac8ae88967f63ad65a0c0022d429ff1c91106851005686f966"
+    },
+    "waiting": {
+      "type": "source-strip",
+      "sha256": "f1a14734ba82ea8377c036915830ae57fd2f8a42e4ced880813cba2111a98ef8"
+    },
+    "running": {
+      "type": "source-strip",
+      "sha256": "7f018d37066a11e6e3d1d59ac427e25a179ff284bfd2b0aeef15cdddec83ff13"
+    },
+    "review": {
+      "type": "source-strip",
+      "sha256": "0df7b7ff3ed8680a7445e1d11f325704ad4ff6851e51b2a2b70b62fa7ece1833"
+    },
+    "look-row-9": {
+      "type": "source-strip",
+      "sha256": "7eaa2b6d71684b148feb416997d72dec6e46736407886b3d66eec80703a6eef5"
+    },
+    "look-row-10": {
+      "type": "source-strip",
+      "sha256": "345db5db43ff352ceffbe8cf65e853fd6b5c65fb3b5e835fe990d631b51debd1"
+    }
+  },
+  "offline_browser": {
+    "errors": [],
+    "network_requests": [],
+    "all_states_tested": [
+      "idle",
+      "waving",
+      "jumping",
+      "failed",
+      "waiting",
+      "running",
+      "review",
+      "running-right",
+      "running-left",
+      "look"
+    ],
+    "callback_count": 152,
+    "window_ms": 2516.6000000000004,
+    "callback_rate_intervals_per_second": 60.001589446078036,
+    "p95_ms": 16.799999999999272
+  },
+  "notice": "Standalone WebGL viewer; native Dot timing remains fixed and is not a 60fps skin. Actual interactive cadence depends on hardware/display."
+}
