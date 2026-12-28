@@ -1,0 +1,20 @@
+# Publicar estos assets en tu repositorio GitHub
+
+Repositorio destino: https://github.com/diegoxd12wee436/Asmoday_Chibi
+
+1. Descarga y extrae `Asmoday_Chibi_Dot_Assets.zip`.
+2. Abre una terminal dentro de la carpeta `Asmoday_Chibi_Dot_Assets`.
+3. Ejecuta estos comandos (si GitHub te pide autenticación, inicia sesión con Git Credential Manager o GitHub CLI):
+
+```bash
+git init
+git branch -M main
+git add .
+git commit -m "Add initial Asmoday Chibi assets"
+git remote add origin https://github.com/diegoxd12wee436/Asmoday_Chibi.git
+git push -u origin main
+```
+
+Si `origin` ya existe, usa `git remote set-url origin https://github.com/diegoxd12wee436/Asmoday_Chibi.git` en vez de `git remote add origin`.
+
+NOTA: este paquete contiene PNGs base y hojas exploratorias. Las hojas exploratorias NO son tiras de animación validadas ni deben cortarse automáticamente para la skin final.
